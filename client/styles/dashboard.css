@@ -56,3 +56,39 @@
 .sidebar-bottom {
   margin-top: auto;
 }
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #A0A4B0;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.sidebar-link:hover {
+  background: #292D38;
+  color: #F1F1F5;
+}
+
+.sidebar-link.active {
+  background: #302A43;
+  color: #B7A3FF;
+}
+
+.sidebar-icon {
+  width: 24px;
+  text-align: center;
+}
+
+.logout-link:hover {
+  background: #3A252B;
+  color: #F08080;
+}
