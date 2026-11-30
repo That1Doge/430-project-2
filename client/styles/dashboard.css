@@ -105,7 +105,7 @@
 }
 
 .dashboard-header p {
-  margin: 0;
+  margin: 0.5;
   color: #A0A4B0;
 }
 
@@ -136,3 +136,18 @@
   font-weight: 700;
 }
 
+.recent-quests {
+  padding: 28px;
+  border: 1px solid #303541;
+  border-radius: 12px;
+  background: #222630;
+}
+
+.recent-quests h2 {
+  margin: 0 0 20px;
+  font-size: 1.2rem;
+}
+
+.recent-quests p {
+  color: #A0A4B0;
+}
