@@ -117,3 +117,14 @@
     color: var(--color-text-secondary);
     font-size: 0.9rem;
 }
+
+.games-page [role='alert'] {
+    margin-bottom: var(--spacing-lg);
+    padding: var(--spacing-md);
+
+    background-color: rgba(225,107,117,0.1);
+    border: 1px solid rgba(225,107,117,0.3);
+    border-radius: var(--radius-md);
+
+    color: var(--color-danger);
+}

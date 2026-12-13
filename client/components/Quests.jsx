@@ -1,5 +1,6 @@
 import React, {useEffect, useState } from 'react';
 import QuestForm from './QuestForm';
+import '../styles/quests.css'
 
 const Quests = () => {
     const [quests, setQuests] = useState([]);
