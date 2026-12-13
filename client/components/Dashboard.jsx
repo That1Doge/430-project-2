@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Sidebar from '../components/Sidebar';
 import '../styles/dashboard.css';
 import Games from './Games';
+import Quests from './Quests';
 
 const Dashboard = ({ user, onLogout }) => {
   const [activePage, setActivePage] = useState('dashboard');
@@ -60,14 +61,12 @@ const Dashboard = ({ user, onLogout }) => {
           </section>
         )}
 
-        {activePage !== 'dashboard' && (
+        {activePage === 'games' && (
           <Games />
         )}
 
         {activePage === 'quests' && (
-          <section className='dashboard-content'>
-            <p>Quests will be available soon.</p>
-          </section>
+          <Quests />
         )}
 
         {activePage === 'achievements' && (
