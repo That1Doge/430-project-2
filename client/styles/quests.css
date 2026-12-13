@@ -145,3 +145,108 @@
 .quests-page .error-message {
     margin-bottom: var(--spacing-lg);
 }
+
+.quest-form {
+    display: flex;
+    flex-direction: column;
+
+    max-width: 650px;
+    margin-bottom: var(--spacing-xl);
+    padding: var(--spacing-xl);
+
+    background-color: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-card);
+}
+
+.quest-form h2 {
+    margin-bottom: var(--spacing-lg);
+    font-size: 1.3rem;
+}
+
+.quest-form label {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+
+    margin-bottom: var(--spacing-md);
+
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.quest-form input:not([type="range"]), .quest-form select, .quest-form textarea {
+    width: 100%;
+    padding: 11px 12px;
+
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+
+    color: var(--color-text);
+    outline: none;
+
+    transition: var(--transition-fast);
+}
+
+.quest-form input:focus, .quest-form select:focus, .quest-form textarea:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 2px rgba(155, 131, 232, 0.15);
+}
+
+.quest-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.quest-form select:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.quest-form input[type="range"] {
+    width: 100%;
+    margin: var(--spacing-sm) 0;
+
+    accent-color: var(--color-accent);
+    cursor: pointer;
+}
+
+.quest-form .form-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-sm);
+}
+
+.quest-form .form-actions button {
+    padding: 10px 18px;
+
+    border: none;
+    border-radius: var(--radius-sm);
+
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+.quest-form .form-actions button[type="submit"] {
+    background-color: var(--color-accent);
+    color: #FFFFFF;
+}
+
+.quest-form .form-actions button[type="submit"]:hover {
+    background-color: var(--color-accent-hover);
+}
+
+.quest-form .form-actions button[type="button"] {
+    background-color: var(--color-sidebar);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
+}
+
+.quest-form .form-actions button[type="button"]:hover {
+    background-color: var(--color-card-hover);
+    color: var(--color-text);
+}

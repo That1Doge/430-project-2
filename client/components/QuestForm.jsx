@@ -45,7 +45,7 @@ const QuestForm = ({ onSubmit, onCancel, initialQuest = null, games = [] }) => {
                     type="text"
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
-                    maxLnegth='100'
+                    maxLength='100'
                     required
                 />
             </label>
