@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import GameForm from './GameForm';
+import '../styles/games.css';
 
 const Games = () => {
     const [games, setGames] = useState([]);
