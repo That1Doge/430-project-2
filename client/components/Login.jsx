@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import '../styles/auth.css';
 
 const Login = ({ onLogin, onSwitchToSignup }) => {
   const [username, setUsername] = useState('');
