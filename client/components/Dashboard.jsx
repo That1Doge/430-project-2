@@ -3,6 +3,7 @@ import Sidebar from '../components/Sidebar';
 import '../styles/dashboard.css';
 import Games from './Games';
 import Quests from './Quests';
+import Achievements from './Achievement';
 
 const Dashboard = ({ user, onLogout }) => {
   const [activePage, setActivePage] = useState('dashboard');
@@ -153,9 +154,7 @@ const Dashboard = ({ user, onLogout }) => {
         )}
 
         {activePage === 'achievements' && (
-          <section className='dashboard-content'>
-            <p>Achievements will be available soon.</p>
-          </section>
+          <Achievements quests={quests}/>
         )}
       </main>
     </div>
