@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 
-const GameForm = ({ onSubmit, onCancel }) => {
-    const [title, setTitle] = useState('');
-    const [platform, setPlatform] = useState('');
-    const [genre, setGenre] = useState('');
-    const [status, setStatus] = useState('Backlog');
-    const [description, setDescription] = useState('');
+const GameForm = ({ onSubmit, onCancel, initialGame = null }) => {
+    const [title, setTitle] = useState(initialGame?.title || '');
+    const [platform, setPlatform] = useState(initialGame?.platform || '');
+    const [genre, setGenre] = useState(initialGame?.genre || '');
+    const [status, setStatus] = useState(initialGame?.status || 'Backlog');
+    const [description, setDescription] = useState( initialGame?.description || '');
 
     const handleSubmit = (e) => {
         e.preventDefault();
@@ -21,7 +21,7 @@ const GameForm = ({ onSubmit, onCancel }) => {
 
     return (
         <form onSubmit={handleSubmit} className="game-form">
-            <h2>Add a Game</h2>
+            <h2>{initialGame ? 'Edit Game' : 'Add a Game'}</h2>
 
             <label htmlFor="game-title">Game Title</label>
             <input
@@ -75,7 +75,7 @@ const GameForm = ({ onSubmit, onCancel }) => {
             />
 
             <div className="game-form-actions">
-                <button type="submit">Save Game</button>
+                <button type="submit">{initialGame ? 'Save Changes' : 'Save Game'}</button>
                 <button type="button" onClick={onCancel}>
                     Cancel
                 </button>
