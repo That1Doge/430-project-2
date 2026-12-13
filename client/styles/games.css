@@ -1,0 +1,22 @@
+.games-page {
+    width: 100%;
+}
+
+.games-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+
+    margin-bottom: var(--spacing-xl);
+}
+
+.games-header h2 {
+    margin-bottom: var(--spacing-xs);
+    font-size: 1.5rem;
+}
+
+.games-header p {
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+}
