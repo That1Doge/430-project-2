@@ -37,6 +37,46 @@
   width: 100%;
 }
 
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--spacing-lg);
+
+  margin-bottom: var(--spacing-2xl);
+}
+
+.stat-card {
+  padding: var(--spacing-lg);
+
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-card);
+  transition: var(--transition-fast);
+}
+
+.stat-card:hover{
+  transform: translateY(-3px);
+  background-color: var(--color-card-hover);
+  border-color: rgba(155,131,232,0.4);
+}
+
+.stat-card h3{
+  margin-bottom: var(--spacing-md);
+
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.stat-card p {
+  color: var(--color-text);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+
 .error-message {
   padding: var(--spacing-md);
 
