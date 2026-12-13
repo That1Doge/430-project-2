@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import '../styles/achievements.css'
 
 const Achievements = ({ quests = [], games = [] }) => {
     const [selectedGame, setSelectedGame] = useState('All');
