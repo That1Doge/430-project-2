@@ -1,4 +1,5 @@
 import React from 'react';
+import '../styles/sidebar.css';
 
 const Sidebar = ({ activePage, onNavigate, onLogout }) => {
   const navigation = [
@@ -15,8 +16,8 @@ const Sidebar = ({ activePage, onNavigate, onLogout }) => {
         <h2>QuestLog</h2>
       </div>
 
-      <nav className="sidebar-navigation">
-        <p className="sidebar-heading">MENU</p>
+      <nav className="sidebar-nav">
+        <p className="sidebar-header">MENU</p>
 
         {navigation.map((item) => (
           <button
@@ -33,7 +34,7 @@ const Sidebar = ({ activePage, onNavigate, onLogout }) => {
         ))}
       </nav>
 
-      <div className="sidebar-bottom">
+      <div className="sidebar-footer">
         <button
           type="button"
           className="sidebar-link logout-link"
