@@ -59,3 +59,61 @@
     box-shadow: var(--shadow-card);
     transition: var(--transition-fast);
 }
+
+.game-card:hover {
+    background-color: var(--color-card-hover);
+    border-color: rgba(155,131,232,0.5);
+    transform: translateY(-3px);
+}
+
+.game-card h3 {
+    margin-bottom: var(--spacing-sm);
+    font-size: 1.5rem;
+}
+
+.game-card p {
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.game-card button {
+    padding: 8px 14px;
+    margin-top: var(--spacing-sm);
+    margin-right: var(--spacing-sm);
+
+    background-color: var(--color-sidebar);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+
+    color: var(--color-text);
+    font-size: 0.85rem;
+    font-weight: 600;
+
+    transition: var(--transition-fast);
+}
+
+.game-card button:hover {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+.games-empty {
+    padding: var(--spacing-2xl);
+    text-align: center;
+
+    background-color: var(--color-card);
+    border: 1px dashed var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.games-empty h3 {
+    margin-bottom: var(--spacing-sm);
+    font-size: 1.2rem;
+}
+
+.games-empty p {
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+}
