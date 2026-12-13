@@ -154,7 +154,7 @@ const Dashboard = ({ user, onLogout }) => {
         )}
 
         {activePage === 'achievements' && (
-          <Achievements quests={quests}/>
+          <Achievements quests={quests} games={games}/>
         )}
       </main>
     </div>

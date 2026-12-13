@@ -42,7 +42,7 @@ const QuestSchema = new mongoose.Schema({
 
     game: {
         type: mongoose.Schema.Types.ObjectId,
-        ref: 'User',
+        ref: 'Game',
         required: true,
     },
 
