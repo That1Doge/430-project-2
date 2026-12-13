@@ -1,0 +1,74 @@
+:root {
+    --color-background: #15171C;
+    --color-sidebar: #1B1E25;
+    --color-card: #222630;
+    --color-card-hover: #292E3A;
+
+    --color-accent: #9B83E8;
+    --color-accent-hover: #AE9AF0;
+
+    --color-success: #55C995;
+    --color-warning: #E8B65C;
+    --color-danger: #E16B75;
+
+    --color-text: #F1F1F5;
+    --color-text-secondary: #A0A4B0;
+    --color-border: #343945;
+
+    --font-primary: 'Segoe UI', Arial, sans-serif;
+
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+
+    --shadow-card: 0 4px 12px rgba(0,0,0,0.2);
+
+    --transition-fast: 0.2s ease;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-primary);
+    line-height: 1.5;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    color: inherit;
+    text-decoration: non;
+}
+
+h1,h2,h3,h4 {
+    color: var(--color-text);
+    line-height: 1.3;
+}
+
+p {
+    color: var(--color-text-secondary);
+}
